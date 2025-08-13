@@ -94,7 +94,7 @@ Como este é um projeto de aprendizado, sugestões e melhorias são bem-vindas! 
 
 ##  Autor
 
-Desenvolvido por Ana Julia Toriani Pessoa durante os estudos com **Alura + Oracle Next Education**.
+Desenvolvido por Ketilly Samilly durante os estudos com **Alura + Oracle Next Education**.
 
 ---
 
